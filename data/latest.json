@@ -1,5 +1,5 @@
 {
-  "fetch_time_utc": "2026-12-03T22:12:53.158469+00:00",
+  "fetch_time_utc": "2026-12-04T11:37:14.300738+00:00",
   "previous_regime": "R1",
   "features": {
     "us2y_level": 4.86,
@@ -21,10 +21,10 @@
     "ig_oas_5d_change_bp": -5.000000000000004,
     "ig_oas_20d_change_bp": 2.9999999999999916,
     "ig_oas_60d_change_bp": 12.99999999999999,
-    "dxy_latest": 105.04100036621094,
-    "dxy_5d_return": 1.322467658416837,
-    "dxy_20d_return": 3.478473210198274,
-    "dxy_60d_return": 6.34909783970794,
+    "dxy_latest": 105.2239990234375,
+    "dxy_5d_return": 1.167192445219789,
+    "dxy_20d_return": 3.617918130250697,
+    "dxy_60d_return": 6.1903349603831925,
     "spy_latest": 739.1799926757812,
     "spy_5d_return": 3.1365955191662964,
     "spy_20d_return": -3.6032400426157962,
@@ -56,7 +56,7 @@
     "lqd_latest": 102.97000122070312,
     "lqd_5d_return": -1.2657011057976564,
     "lqd_20d_return": -1.464113664398925,
-    "lqd_60d_return": -1.4219389965674178,
+    "lqd_60d_return": -1.4219317964441758,
     "iwm_spy_20d_relative": 1.029478391550498,
     "eem_spy_20d_relative": 1.8667913029671523,
     "qqq_spy_20d_relative": 0.7432012083974038,
@@ -106,41 +106,41 @@
         "group": "fred",
         "source": "FRED:DGS2",
         "latest_date": "2026-12-02",
-        "freshness": "Fresh",
+        "freshness": "Acceptable",
         "error": null
       },
       "us10y": {
         "group": "fred",
         "source": "FRED:DGS10",
         "latest_date": "2026-12-02",
-        "freshness": "Fresh",
+        "freshness": "Acceptable",
         "error": null
       },
       "us30y": {
         "group": "fred",
         "source": "FRED:DGS30",
         "latest_date": "2026-12-02",
-        "freshness": "Fresh",
+        "freshness": "Acceptable",
         "error": null
       },
       "hy_oas": {
         "group": "fred",
         "source": "FRED:BAMLH0A0HYM2",
         "latest_date": "2026-12-02",
-        "freshness": "Fresh",
+        "freshness": "Acceptable",
         "error": null
       },
       "ig_oas": {
         "group": "fred",
         "source": "FRED:BAMLC0A0CM",
         "latest_date": "2026-12-02",
-        "freshness": "Fresh",
+        "freshness": "Acceptable",
         "error": null
       },
       "dxy": {
         "group": "yahoo",
         "source": "Yahoo:DX-Y.NYB",
-        "latest_date": "2026-12-03",
+        "latest_date": "2026-12-04",
         "freshness": "Fresh",
         "error": null
       },
@@ -203,7 +203,7 @@
     },
     "missing": [],
     "stale": [],
-    "latest_market_date": "2026-12-03",
+    "latest_market_date": "2026-12-04",
     "overall_freshness": "Fresh"
   },
   "alerts": {
