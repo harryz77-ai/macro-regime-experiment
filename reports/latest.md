@@ -2,8 +2,8 @@
 
 ## 1. Timestamp
 
-- Fetch time UTC: 2026-12-05T04:36:47.234447+00:00
-- Latest market date: 2026-12-04
+- Fetch time UTC: 2026-12-08T08:26:17.155176+00:00
+- Latest market date: 2026-12-08
 - Overall data freshness: Fresh
 - Missing fields: none
 - Stale fields: none
@@ -19,19 +19,19 @@
 
 | Indicator | Latest | 5D | 20D | 60D | Regime Signal |
 |---|---:|---:|---:|---:|---|
-| US 10Y yield | 5.080% | 23.0 bp | 13.0 bp | 30.0 bp | Long-end rate pressure |
-| US 30Y yield | 5.420% | 18.0 bp | 10.0 bp | 18.0 bp | Term premium / fiscal supply pressure |
-| DXY | 104.94 | 0.90% | 3.34% | 5.91% | Dollar pressure |
-| SPY | 728.08 | -0.03% | -0.67% | -3.69% | Broad risk asset |
-| QQQ | 654.41 | 0.53% | 1.14% | -7.56% | High-duration growth |
-| IWM | 275.80 | 0.73% | 1.78% | -3.89% | Small-cap financing sensitivity |
-| TLT | 80.51 | -0.94% | -1.73% | 0.49% | Long-duration bond stress |
-| EEM | 59.13 | 1.77% | 1.86% | -11.75% | EM dollar/rate transmission |
-| HYG | 76.35 | -0.34% | -1.20% | -1.95% | Credit market proxy |
-| HY OAS | 3.48% | -29.0 bp | 0.0 bp | 78.0 bp | Credit spread stress |
-| IG OAS | 0.93% | -6.0 bp | 0.0 bp | 13.0 bp | Investment-grade credit stress |
-| IWM - SPY relative | n/a | n/a | 2.45 pp | n/a | Small-cap relative stress |
-| EEM - SPY relative | n/a | n/a | 2.53 pp | n/a | EM relative stress |
+| US 10Y yield | 5.010% | 7.0 bp | 11.0 bp | 21.0 bp | Long-end rate pressure |
+| US 30Y yield | 5.370% | 4.0 bp | 9.0 bp | 12.0 bp | Term premium / fiscal supply pressure |
+| DXY | 104.69 | -0.03% | 2.99% | 5.26% | Dollar pressure |
+| SPY | 721.14 | -1.61% | -1.92% | -5.41% | Broad risk asset |
+| QQQ | 644.16 | -2.13% | -1.82% | -9.80% | High-duration growth |
+| IWM | 271.44 | -0.79% | -0.81% | -5.79% | Small-cap financing sensitivity |
+| TLT | 80.63 | -1.08% | -1.57% | 0.53% | Long-duration bond stress |
+| EEM | 58.03 | -2.89% | -2.19% | -14.46% | EM dollar/rate transmission |
+| HYG | 76.16 | -0.60% | -1.39% | -2.17% | Credit market proxy |
+| HY OAS | 3.55% | -13.0 bp | 13.0 bp | 90.0 bp | Credit spread stress |
+| IG OAS | 0.94% | -3.0 bp | 1.0 bp | 14.0 bp | Investment-grade credit stress |
+| IWM - SPY relative | n/a | n/a | 1.11 pp | n/a | Small-cap relative stress |
+| EEM - SPY relative | n/a | n/a | -0.27 pp | n/a | EM relative stress |
 
 ## 4. Regime Probability
 
