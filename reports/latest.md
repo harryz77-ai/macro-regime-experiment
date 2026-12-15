@@ -2,8 +2,8 @@
 
 ## 1. Timestamp
 
-- Fetch time UTC: 2026-12-12T12:24:59.745452+00:00
-- Latest market date: 2026-12-11
+- Fetch time UTC: 2026-12-15T16:56:34.682543+00:00
+- Latest market date: 2026-12-15
 - Overall data freshness: Fresh
 - Missing fields: none
 - Stale fields: none
@@ -11,7 +11,7 @@
 ## 2. Current Regime Conclusion
 
 - Most likely regime: **R1 — Bear steepening + dollar pressure**
-- Posterior probability: **37.5%**
+- Posterior probability: **42.7%**
 - Previous regime: R1
 - Model type: deterministic feature scoring + optional Markov prior
 
@@ -19,32 +19,32 @@
 
 | Indicator | Latest | 5D | 20D | 60D | Regime Signal |
 |---|---:|---:|---:|---:|---|
-| US 10Y yield | 4.930% | -15.0 bp | -5.0 bp | -4.0 bp | Long-end rate pressure |
-| US 30Y yield | 5.300% | -12.0 bp | -5.0 bp | -4.0 bp | Term premium / fiscal supply pressure |
-| DXY | 105.51 | 0.58% | 2.27% | 5.28% | Dollar pressure |
-| SPY | 705.29 | -3.13% | -6.85% | -7.29% | Broad risk asset |
-| QQQ | 640.57 | -2.11% | -6.92% | -10.56% | High-duration growth |
-| IWM | 263.25 | -4.55% | -5.46% | -7.77% | Small-cap financing sensitivity |
-| TLT | 81.78 | 1.58% | 2.99% | 1.23% | Long-duration bond stress |
-| EEM | 57.30 | -3.09% | -6.28% | -14.36% | EM dollar/rate transmission |
-| HYG | 76.12 | -0.30% | -0.60% | -1.86% | Credit market proxy |
-| HY OAS | 3.76% | 28.0 bp | 56.0 bp | 106.0 bp | Credit spread stress |
-| IG OAS | 0.97% | 4.0 bp | 8.0 bp | 19.0 bp | Investment-grade credit stress |
-| IWM - SPY relative | n/a | n/a | 1.39 pp | n/a | Small-cap relative stress |
-| EEM - SPY relative | n/a | n/a | 0.57 pp | n/a | EM relative stress |
+| US 10Y yield | 4.880% | -13.0 bp | -22.0 bp | -12.0 bp | Long-end rate pressure |
+| US 30Y yield | 5.260% | -11.0 bp | -17.0 bp | -10.0 bp | Term premium / fiscal supply pressure |
+| DXY | 105.85 | 1.06% | 2.22% | 5.39% | Dollar pressure |
+| SPY | 694.75 | -4.09% | -6.11% | -10.18% | Broad risk asset |
+| QQQ | 634.19 | -2.39% | -4.16% | -14.47% | High-duration growth |
+| IWM | 258.83 | -4.31% | -5.17% | -9.37% | Small-cap financing sensitivity |
+| TLT | 82.08 | 2.12% | 3.82% | 1.58% | Long-duration bond stress |
+| EEM | 55.18 | -5.55% | -6.30% | -19.83% | EM dollar/rate transmission |
+| HYG | 76.04 | -0.23% | -0.39% | -1.92% | Credit market proxy |
+| HY OAS | 3.85% | 22.0 bp | 51.0 bp | 119.0 bp | Credit spread stress |
+| IG OAS | 1.01% | 5.0 bp | 11.0 bp | 24.0 bp | Investment-grade credit stress |
+| IWM - SPY relative | n/a | n/a | 0.94 pp | n/a | Small-cap relative stress |
+| EEM - SPY relative | n/a | n/a | -0.19 pp | n/a | EM relative stress |
 
 ## 4. Regime Probability
 
 | Regime | Probability | Interpretation |
 |---|---:|---|
-| R0 | 31.2% | High-rate absorption |
-| R1 | 37.5% | Bear steepening + dollar pressure |
-| R2 | 16.4% | Credit / sovereign stress spillover |
-| R3 | 15.0% | Rate decline / policy repair |
+| R0 | 21.2% | High-rate absorption |
+| R1 | 42.7% | Bear steepening + dollar pressure |
+| R2 | 18.7% | Credit / sovereign stress spillover |
+| R3 | 17.3% | Rate decline / policy repair |
 
 ## 5. Signal Evidence
 
-- **R0**: 10Y yield is high but not accelerating
+- **R0**: no strong evidence
 - **R1**: DXY strengthened over 20D
 - **R2**: no strong evidence
 - **R3**: no strong evidence
