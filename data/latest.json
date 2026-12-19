@@ -1,30 +1,30 @@
 {
-  "fetch_time_utc": "2026-12-18T02:36:22.510216+00:00",
+  "fetch_time_utc": "2026-12-19T02:28:01.413483+00:00",
   "previous_regime": "R1",
   "features": {
-    "us2y_level": 4.71,
-    "us10y_level": 4.9,
-    "us30y_level": 5.3,
-    "us10y_5d_change_bp": -1.9999999999999574,
-    "us10y_20d_change_bp": -19.99999999999993,
-    "us10y_60d_change_bp": -10.999999999999943,
-    "us30y_5d_change_bp": -0.9999999999999787,
-    "us30y_20d_change_bp": -16.000000000000014,
-    "us30y_60d_change_bp": -4.0000000000000036,
-    "curve_10y2y": 0.1900000000000004,
-    "curve_30y10y": 0.39999999999999947,
-    "hy_oas_level": 3.89,
-    "ig_oas_level": 1.03,
-    "hy_oas_5d_change_bp": 24.00000000000002,
-    "hy_oas_20d_change_bp": 41.99999999999999,
-    "hy_oas_60d_change_bp": 116.00000000000001,
-    "ig_oas_5d_change_bp": 8.000000000000007,
-    "ig_oas_20d_change_bp": 9.999999999999998,
-    "ig_oas_60d_change_bp": 26.0,
-    "dxy_latest": 105.94100189208984,
-    "dxy_5d_return": 0.25646231460252356,
-    "dxy_20d_return": 2.003659993750162,
-    "dxy_60d_return": 4.788331840784266,
+    "us2y_level": null,
+    "us10y_level": null,
+    "us30y_level": null,
+    "us10y_5d_change_bp": null,
+    "us10y_20d_change_bp": null,
+    "us10y_60d_change_bp": null,
+    "us30y_5d_change_bp": null,
+    "us30y_20d_change_bp": null,
+    "us30y_60d_change_bp": null,
+    "curve_10y2y": null,
+    "curve_30y10y": null,
+    "hy_oas_level": 3.71,
+    "ig_oas_level": null,
+    "hy_oas_5d_change_bp": -4.999999999999982,
+    "hy_oas_20d_change_bp": 18.999999999999993,
+    "hy_oas_60d_change_bp": 91.00000000000001,
+    "ig_oas_5d_change_bp": null,
+    "ig_oas_20d_change_bp": null,
+    "ig_oas_60d_change_bp": null,
+    "dxy_latest": 106.44100189208984,
+    "dxy_5d_return": 0.8823805677278918,
+    "dxy_20d_return": 2.445621105768736,
+    "dxy_60d_return": 5.085399279301295,
     "spy_latest": 719.1400146484375,
     "spy_5d_return": 2.223171947183733,
     "spy_20d_return": -1.514653159915036,
@@ -56,7 +56,7 @@
     "lqd_latest": 103.44999694824219,
     "lqd_5d_return": -0.2891595679593406,
     "lqd_20d_return": 0.7160964986232532,
-    "lqd_60d_return": 0.8169434707833156,
+    "lqd_60d_return": 0.8169509667332431,
     "iwm_spy_20d_relative": -0.012627594507530482,
     "eem_spy_20d_relative": 2.305958604377989,
     "qqq_spy_20d_relative": 2.709480344662829,
@@ -64,15 +64,13 @@
   },
   "classification": {
     "scores": {
-      "R0": 1,
+      "R0": 0,
       "R1": 2,
       "R2": 0,
       "R3": 0
     },
     "evidence": {
-      "R0": [
-        "10Y yield is high but not accelerating"
-      ],
+      "R0": [],
       "R1": [
         "DXY strengthened over 20D",
         "credit spread pressure is not yet disorderly"
@@ -81,10 +79,10 @@
       "R3": []
     },
     "signal_probability": {
-      "R0": 0.2424713343705328,
-      "R1": 0.5396298786278032,
-      "R2": 0.10894939350083196,
-      "R3": 0.10894939350083196
+      "R0": 0.12573820231545918,
+      "R1": 0.6227853930536223,
+      "R2": 0.12573820231545918,
+      "R3": 0.12573820231545918
     },
     "markov_prior": {
       "R0": 0.25,
@@ -93,10 +91,10 @@
       "R3": 0.14
     },
     "posterior_probability": {
-      "R0": 0.24510636734084632,
-      "R1": 0.5012594211080721,
-      "R2": 0.1338171057755408,
-      "R3": 0.11981710577554078
+      "R0": 0.16922983150504844,
+      "R1": 0.5553105054848545,
+      "R2": 0.14472983150504848,
+      "R3": 0.13072983150504847
     },
     "top_regime": "R1"
   },
@@ -105,42 +103,42 @@
       "us2y": {
         "group": "fred",
         "source": "FRED:DGS2",
-        "latest_date": "2026-12-16",
-        "freshness": "Acceptable",
-        "error": null
+        "latest_date": null,
+        "freshness": "Missing",
+        "error": "HTTP Error 403: Forbidden"
       },
       "us10y": {
         "group": "fred",
         "source": "FRED:DGS10",
-        "latest_date": "2026-12-16",
-        "freshness": "Acceptable",
-        "error": null
+        "latest_date": null,
+        "freshness": "Missing",
+        "error": "HTTP Error 403: Forbidden"
       },
       "us30y": {
         "group": "fred",
         "source": "FRED:DGS30",
-        "latest_date": "2026-12-16",
-        "freshness": "Acceptable",
-        "error": null
+        "latest_date": null,
+        "freshness": "Missing",
+        "error": "HTTP Error 403: Forbidden"
       },
       "hy_oas": {
         "group": "fred",
         "source": "FRED:BAMLH0A0HYM2",
-        "latest_date": "2026-12-16",
-        "freshness": "Acceptable",
+        "latest_date": "2026-12-17",
+        "freshness": "Fresh",
         "error": null
       },
       "ig_oas": {
         "group": "fred",
         "source": "FRED:BAMLC0A0CM",
-        "latest_date": "2026-12-16",
-        "freshness": "Acceptable",
-        "error": null
+        "latest_date": null,
+        "freshness": "Missing",
+        "error": "HTTP Error 403: Forbidden"
       },
       "dxy": {
         "group": "yahoo",
         "source": "Yahoo:DX-Y.NYB",
-        "latest_date": "2026-12-17",
+        "latest_date": "2026-12-18",
         "freshness": "Fresh",
         "error": null
       },
@@ -201,9 +199,14 @@
         "error": null
       }
     },
-    "missing": [],
+    "missing": [
+      "us2y",
+      "us10y",
+      "us30y",
+      "ig_oas"
+    ],
     "stale": [],
-    "latest_market_date": "2026-12-17",
+    "latest_market_date": "2026-12-18",
     "overall_freshness": "Fresh"
   },
   "alerts": {
