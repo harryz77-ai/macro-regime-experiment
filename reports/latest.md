@@ -2,8 +2,8 @@
 
 ## 1. Timestamp
 
-- Fetch time UTC: 2026-12-22T04:02:56.173187+00:00
-- Latest market date: 2026-12-21
+- Fetch time UTC: 2026-12-23T03:30:17.010635+00:00
+- Latest market date: 2026-12-22
 - Overall data freshness: Fresh
 - Missing fields: none
 - Stale fields: none
@@ -19,17 +19,17 @@
 
 | Indicator | Latest | 5D | 20D | 60D | Regime Signal |
 |---|---:|---:|---:|---:|---|
-| US 10Y yield | 4.980% | 10.0 bp | -6.0 bp | 2.0 bp | Long-end rate pressure |
-| US 30Y yield | 5.370% | 11.0 bp | -3.0 bp | 8.0 bp | Term premium / fiscal supply pressure |
-| DXY | 106.27 | 0.33% | 2.37% | 5.25% | Dollar pressure |
+| US 10Y yield | 5.020% | 16.0 bp | 10.0 bp | -9.0 bp | Long-end rate pressure |
+| US 30Y yield | 5.410% | 17.0 bp | 10.0 bp | 1.0 bp | Term premium / fiscal supply pressure |
+| DXY | 106.21 | 0.47% | 1.81% | 4.95% | Dollar pressure |
 | SPY | 731.48 | 5.22% | 6.39% | -4.86% | Broad risk asset |
 | QQQ | 677.99 | 7.50% | 11.62% | -8.77% | High-duration growth |
 | IWM | 267.59 | 2.97% | 4.70% | -4.71% | Small-cap financing sensitivity |
 | TLT | 79.98 | -2.47% | -1.01% | 2.49% | Long-duration bond stress |
 | EEM | 57.54 | 3.34% | 8.37% | -14.17% | EM dollar/rate transmission |
 | HYG | 76.16 | 0.63% | 0.85% | -0.17% | Credit market proxy |
-| HY OAS | 3.65% | -15.0 bp | -11.0 bp | 72.0 bp | Credit spread stress |
-| IG OAS | 0.97% | -2.0 bp | -1.0 bp | 16.0 bp | Investment-grade credit stress |
+| HY OAS | 3.57% | -28.0 bp | -6.0 bp | 55.0 bp | Credit spread stress |
+| IG OAS | 0.96% | -5.0 bp | -1.0 bp | 13.0 bp | Investment-grade credit stress |
 | IWM - SPY relative | n/a | n/a | -1.68 pp | n/a | Small-cap relative stress |
 | EEM - SPY relative | n/a | n/a | 1.99 pp | n/a | EM relative stress |
 
@@ -61,7 +61,7 @@
 ## 7. Risk Alerts
 
 - R1 continuation: **ON**
-- R2 upgrade warning: **not confirmed**
+- R2 upgrade warning: **ON**
 - R3 policy-repair signal: **not confirmed**
 
 ## 8. Interpretation

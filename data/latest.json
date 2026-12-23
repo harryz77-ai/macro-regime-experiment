@@ -1,30 +1,30 @@
 {
-  "fetch_time_utc": "2026-12-22T04:02:56.173187+00:00",
+  "fetch_time_utc": "2026-12-23T03:30:17.010635+00:00",
   "previous_regime": "R1",
   "features": {
-    "us2y_level": 4.81,
-    "us10y_level": 4.98,
-    "us30y_level": 5.37,
-    "us10y_5d_change_bp": 10.000000000000053,
-    "us10y_20d_change_bp": -5.999999999999961,
-    "us10y_60d_change_bp": 2.000000000000046,
-    "us30y_5d_change_bp": 11.000000000000032,
-    "us30y_20d_change_bp": -3.000000000000025,
-    "us30y_60d_change_bp": 8.000000000000007,
-    "curve_10y2y": 0.17000000000000082,
-    "curve_30y10y": 0.3899999999999997,
-    "hy_oas_level": 3.65,
-    "ig_oas_level": 0.97,
-    "hy_oas_5d_change_bp": -14.999999999999991,
-    "hy_oas_20d_change_bp": -10.999999999999988,
-    "hy_oas_60d_change_bp": 71.99999999999997,
-    "ig_oas_5d_change_bp": -2.0000000000000018,
+    "us2y_level": 4.86,
+    "us10y_level": 5.02,
+    "us30y_level": 5.41,
+    "us10y_5d_change_bp": 15.999999999999925,
+    "us10y_20d_change_bp": 9.999999999999964,
+    "us10y_60d_change_bp": -9.000000000000075,
+    "us30y_5d_change_bp": 16.999999999999993,
+    "us30y_20d_change_bp": 10.000000000000053,
+    "us30y_60d_change_bp": 0.9999999999999787,
+    "curve_10y2y": 0.15999999999999925,
+    "curve_30y10y": 0.39000000000000057,
+    "hy_oas_level": 3.57,
+    "ig_oas_level": 0.96,
+    "hy_oas_5d_change_bp": -28.000000000000025,
+    "hy_oas_20d_change_bp": -6.000000000000005,
+    "hy_oas_60d_change_bp": 54.999999999999986,
+    "ig_oas_5d_change_bp": -5.000000000000004,
     "ig_oas_20d_change_bp": -1.0000000000000009,
-    "ig_oas_60d_change_bp": 15.999999999999993,
-    "dxy_latest": 106.27300262451172,
-    "dxy_5d_return": 0.3332746050498825,
-    "dxy_20d_return": 2.372608731184833,
-    "dxy_60d_return": 5.25205639268751,
+    "ig_oas_60d_change_bp": 13.0,
+    "dxy_latest": 106.21199798583984,
+    "dxy_5d_return": 0.4653771845023025,
+    "dxy_20d_return": 1.8136486738405289,
+    "dxy_60d_return": 4.95257034460288,
     "spy_latest": 731.47998046875,
     "spy_5d_return": 5.224152645053892,
     "spy_20d_return": 6.386519307962923,
@@ -52,7 +52,7 @@
     "hyg_latest": 76.16000366210938,
     "hyg_5d_return": 0.6344060807817797,
     "hyg_20d_return": 0.8510940523434485,
-    "hyg_60d_return": -0.17382302452062515,
+    "hyg_60d_return": -0.17383300731103057,
     "lqd_latest": 102.97000122070312,
     "lqd_5d_return": -0.5471918926761687,
     "lqd_20d_return": 0.17310711272580104,
@@ -108,42 +108,42 @@
       "us2y": {
         "group": "fred",
         "source": "FRED:DGS2",
-        "latest_date": "2026-12-18",
+        "latest_date": "2026-12-21",
         "freshness": "Acceptable",
         "error": null
       },
       "us10y": {
         "group": "fred",
         "source": "FRED:DGS10",
-        "latest_date": "2026-12-18",
+        "latest_date": "2026-12-21",
         "freshness": "Acceptable",
         "error": null
       },
       "us30y": {
         "group": "fred",
         "source": "FRED:DGS30",
-        "latest_date": "2026-12-18",
+        "latest_date": "2026-12-21",
         "freshness": "Acceptable",
         "error": null
       },
       "hy_oas": {
         "group": "fred",
         "source": "FRED:BAMLH0A0HYM2",
-        "latest_date": "2026-12-18",
+        "latest_date": "2026-12-21",
         "freshness": "Acceptable",
         "error": null
       },
       "ig_oas": {
         "group": "fred",
         "source": "FRED:BAMLC0A0CM",
-        "latest_date": "2026-12-18",
+        "latest_date": "2026-12-21",
         "freshness": "Acceptable",
         "error": null
       },
       "dxy": {
         "group": "yahoo",
         "source": "Yahoo:DX-Y.NYB",
-        "latest_date": "2026-12-21",
+        "latest_date": "2026-12-22",
         "freshness": "Fresh",
         "error": null
       },
@@ -151,67 +151,67 @@
         "group": "yahoo",
         "source": "Yahoo:SPY",
         "latest_date": "2026-12-21",
-        "freshness": "Fresh",
+        "freshness": "Acceptable",
         "error": null
       },
       "qqq": {
         "group": "yahoo",
         "source": "Yahoo:QQQ",
         "latest_date": "2026-12-21",
-        "freshness": "Fresh",
+        "freshness": "Acceptable",
         "error": null
       },
       "iwm": {
         "group": "yahoo",
         "source": "Yahoo:IWM",
         "latest_date": "2026-12-21",
-        "freshness": "Fresh",
+        "freshness": "Acceptable",
         "error": null
       },
       "tlt": {
         "group": "yahoo",
         "source": "Yahoo:TLT",
         "latest_date": "2026-12-21",
-        "freshness": "Fresh",
+        "freshness": "Acceptable",
         "error": null
       },
       "uup": {
         "group": "yahoo",
         "source": "Yahoo:UUP",
         "latest_date": "2026-12-21",
-        "freshness": "Fresh",
+        "freshness": "Acceptable",
         "error": null
       },
       "eem": {
         "group": "yahoo",
         "source": "Yahoo:EEM",
         "latest_date": "2026-12-21",
-        "freshness": "Fresh",
+        "freshness": "Acceptable",
         "error": null
       },
       "hyg": {
         "group": "yahoo",
         "source": "Yahoo:HYG",
         "latest_date": "2026-12-21",
-        "freshness": "Fresh",
+        "freshness": "Acceptable",
         "error": null
       },
       "lqd": {
         "group": "yahoo",
         "source": "Yahoo:LQD",
         "latest_date": "2026-12-21",
-        "freshness": "Fresh",
+        "freshness": "Acceptable",
         "error": null
       }
     },
     "missing": [],
     "stale": [],
-    "latest_market_date": "2026-12-21",
+    "latest_market_date": "2026-12-22",
     "overall_freshness": "Fresh"
   },
   "alerts": {
     "R1 continuation": "ON",
-    "R2 upgrade warning": "not confirmed",
+    "R2 upgrade warning": "ON",
     "R3 policy-repair signal": "not confirmed"
   }
 }
