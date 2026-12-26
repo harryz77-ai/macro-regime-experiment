@@ -2,7 +2,7 @@
 
 ## 1. Timestamp
 
-- Fetch time UTC: 2026-12-25T03:17:54.327524+00:00
+- Fetch time UTC: 2026-12-26T03:14:37.956718+00:00
 - Latest market date: 2026-12-24
 - Overall data freshness: Fresh
 - Missing fields: none
@@ -21,7 +21,7 @@
 |---|---:|---:|---:|---:|---|
 | US 10Y yield | 5.020% | 18.0 bp | 10.0 bp | -16.0 bp | Long-end rate pressure |
 | US 30Y yield | 5.410% | 17.0 bp | 12.0 bp | -6.0 bp | Term premium / fiscal supply pressure |
-| DXY | 106.06 | 0.01% | 2.31% | 4.55% | Dollar pressure |
+| DXY | 106.06 | 0.01% | 2.31% | 4.54% | Dollar pressure |
 | SPY | 740.23 | 3.27% | 3.62% | -2.62% | Broad risk asset |
 | QQQ | 680.84 | 2.19% | 7.59% | -7.81% | High-duration growth |
 | IWM | 268.07 | 1.19% | 0.11% | -3.14% | Small-cap financing sensitivity |
